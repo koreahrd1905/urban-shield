@@ -1,5 +1,5 @@
 /* URBAN SHIELD 오프라인 캐시 — 파일 수정 후 버전 문자열을 올리면 새 버전으로 교체됨 */
-const CACHE = 'us-v1.0.0';
+const CACHE = 'bs-v2.0.0';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()).catch((err) => console.error('[SW] 캐시 실패', err)));

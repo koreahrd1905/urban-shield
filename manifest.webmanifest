@@ -1,7 +1,7 @@
 {
-  "name": "URBAN SHIELD — 도심 대테러 저격 작전",
-  "short_name": "URBAN SHIELD",
-  "description": "Three.js 기반 3D 저격 시뮬레이션 게임",
+  "name": "BLACK SUNSET — 대테러 특수작전",
+  "short_name": "BLACK SUNSET",
+  "description": "Three.js 기반 3D 전술 슈팅 게임 (저격·침투·구출)",
   "lang": "ko",
   "id": "./",
   "start_url": "./",
